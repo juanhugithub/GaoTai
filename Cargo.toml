@@ -1,0 +1,21 @@
+[package]
+name = "gaotai"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+arboard = "3.4"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+dirs = "6.0"
+eframe = { version = "0.33", default-features = true }
+egui = "0.33"
+rfd = "0.15"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tempfile = "3.23"
+zip = "6.0"
+
+[profile.release]
+lto = true
+codegen-units = 1
